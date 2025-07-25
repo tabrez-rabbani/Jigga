@@ -217,6 +217,8 @@ export default function AboutPage() {
                   <Image
                     src="/img/brand.png"
                     alt="Brand Strategy Left"
+                    width={800}
+                    height={600}
                     className="w-full h-full object-cover object-center rounded-2xl"
                   />
                 </div>
@@ -226,6 +228,8 @@ export default function AboutPage() {
                   <Image
                     src="/img/about_img3.jpg"
                     alt="Brand Strategy Right"
+                    width={800}
+                    height={600}
                     className="w-full h-full object-cover object-center rounded-2xl"
                   />
                 </div>
