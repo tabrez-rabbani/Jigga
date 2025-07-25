@@ -45,8 +45,8 @@ export default function Footer() {
     ];
 
     const socialLinks = [
-        { icon: FaInstagram, href: '#', label: 'Instagram', color: 'hover:text-pink-400' },
-        { icon: FaFacebookF, href: '#', label: 'Facebook', color: 'hover:text-blue-400' },
+        { icon: FaInstagram, href: 'https://www.instagram.com/jiggadabeli_official?igsh=cGJqZjFidzVxdThn', label: 'Instagram', color: 'hover:text-pink-400' },
+        { icon: FaFacebookF, href: 'https://www.facebook.com/profile.php?id=61578205075795', label: 'Facebook', color: 'hover:text-blue-400' },
         { icon: FaXTwitter, href: '#', label: 'Twitter', color: 'hover:text-gray-300' },
         { icon: FaLinkedinIn, href: '#', label: 'LinkedIn', color: 'hover:text-blue-300' },
         { icon: FaYoutube, href: '#', label: 'YouTube', color: 'hover:text-red-400' }
@@ -104,6 +104,7 @@ export default function Footer() {
                                         href={social.href}
                                         aria-label={social.label}
                                         className={`w-10 h-10 rounded-xl bg-[#f8f8f8] flex items-center justify-center text-[#0a2342]/60 hover:bg-[#ffc72c] hover:text-white transition-all duration-300 hover:scale-110 hover:shadow-lg ${social.color}`}
+                                        {...(social.label === 'Instagram' || social.label === 'Facebook' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                                     >
                                         <social.icon size={18} />
                                     </a>
@@ -164,7 +165,7 @@ export default function Footer() {
                                     </div>
                                     <div>
                                         <p className="text-sm font-semibold text-[#0a2342]">Call Us</p>
-                                        <p className="text-sm text-[#0a2342]/70">+91-9876543210</p>
+                                        <p className="text-sm text-[#0a2342]/70">7982358488</p>
                                         <p className="text-xs text-[#0a2342]/50">Mon-Sun: 9 AM - 10 PM</p>
                                     </div>
                                 </div>
@@ -175,7 +176,7 @@ export default function Footer() {
                                     </div>
                                     <div>
                                         <p className="text-sm font-semibold text-[#0a2342]">Email Us</p>
-                                        <p className="text-sm text-[#0a2342]/70">franchise@jiggacafe.com</p>
+                                        <p className="text-sm text-[#0a2342]/70">Jiggadabeli@gmail.com</p>
                                         <p className="text-xs text-[#0a2342]/50">Quick Response Guaranteed</p>
                                     </div>
                                 </div>
@@ -186,7 +187,7 @@ export default function Footer() {
                                     </div>
                                     <div>
                                         <p className="text-sm font-semibold text-[#0a2342]">Head Office</p>
-                                        <p className="text-sm text-[#0a2342]/70">Mumbai, Maharashtra</p>
+                                        <p className="text-sm text-[#0a2342]/70">Pune, Maharashtra</p>
                                         <p className="text-xs text-[#0a2342]/50">India</p>
                                     </div>
                                 </div>

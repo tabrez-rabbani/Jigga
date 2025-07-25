@@ -66,8 +66,8 @@ export default function Navbar() {
               <Image src="/img/logo.jpg" alt="Logo" width={44} height={44} className="object-cover rounded-full" priority />
             </span>
             <span className={`text-xl font-semibold tracking-wide transition-all duration-300 ${scrolled
-                ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
-                : 'text-white'
+              ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
+              : 'text-white'
               }`}>JIGGA</span>
           </Link>
         </div>
@@ -96,8 +96,8 @@ export default function Navbar() {
             <Image src="/img/logo.jpg" alt="Logo" width={36} height={36} className="object-cover rounded-full" priority />
           </span>
           <span className={`text-lg font-semibold tracking-wide transition-all duration-300 ${scrolled
-              ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
-              : 'text-white'
+            ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
+            : 'text-white'
             }`}>JIGGA</span>
         </Link>
 

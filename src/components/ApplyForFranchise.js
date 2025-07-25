@@ -162,13 +162,13 @@ export default function ApplyForFranchise() {
       <section className="w-full max-w-6xl mx-auto px-2 sm:px-6 lg:px-8 mt-10 mb-10">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-x-20 items-start justify-center">
           {/* Left: Heading, paragraph, image */}
-          <div className="flex-1 min-w-[320px] max-w-xl flex flex-col items-start">
-            <h2 className="text-4xl font-extrabold text-[#522c1b] mb-4">Why We Rock?</h2>
-            <p className="text-base md:text-lg text-[#222] mb-6">
-              Take the first step and become a part of the ever-growing Jigga Dabeli & Pizza Cafe family! Our vision is to deliver a unique blend of authentic Indian street food and gourmet pizzas to every corner of India. With <span className="font-bold">50K+ Happy Customers, 25+ Franchise Outlets, 10+ Years of Experience</span>, and a menu loved by all ages, we have achieved incredible milestones. Join us and experience the taste, trust, and tradition that sets us apart!
+          <div className="flex-1 min-w-[320px] max-w-xl flex flex-col items-center sm:items-start text-center sm:text-left px-2 sm:px-0">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#522c1b] mb-3 sm:mb-4">How We Beat!</h2>
+            <p className="text-base md:text-lg text-[#222] mb-4 sm:mb-6">
+              So, Take the first step and become a part of the ever-growing Jigga Dabeli & Pizza Cafe family! Our vision is to deliver a unique blend of authentic Indian street food and gourmet pizzas to every corner of India. With <span className="font-bold">50K+ Happy Customers, 25+ Franchise Outlets, 10+ Years of Experience</span>, and a menu loved by all ages, we have achieved incredible milestones. Join us and experience the taste, trust, and tradition that sets us apart!
             </p>
-            <div className="w-full rounded-2xl overflow-hidden shadow-xl border border-[#e6e6e6] bg-white">
-              <Image src="/img/about_img2.png" alt="Jigga Team" width={800} height={340} className="object-cover w-full h-full min-h-[220px] max-h-[340px]" />
+            <div className="w-full rounded-2xl overflow-hidden shadow-xl border border-[#e6e6e6] bg-white mb-4 sm:mb-0">
+              <Image src="/img/about_img2.png" alt="Jigga Team" width={800} height={340} className="object-cover w-full h-full min-h-[180px] max-h-[260px] sm:min-h-[220px] sm:max-h-[340px]" />
             </div>
           </div>
           {/* Right: 2x2 grid of cards */}

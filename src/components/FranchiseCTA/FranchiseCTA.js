@@ -1,6 +1,12 @@
+"use client";
+
 import { SparklesIcon, TrophyIcon, ArrowRightIcon } from '@heroicons/react/24/solid';
+import { useState } from 'react';
+import CallbackFormModal from '../RequestCallModal';
+import Link from 'next/link';
 
 export default function FranchiseCTA() {
+  const [showRequestCallModal, setShowRequestCallModal] = useState(false);
   return (
     <div className="relative py-10 sm:py-16 md:py-24 bg-gradient-to-br from-[#0a2342] via-[#1d3557] to-[#05152a] overflow-hidden">
       {/* Background Patterns */}
@@ -25,17 +31,24 @@ export default function FranchiseCTA() {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6">
-          <button className="group bg-[#ffc72c] text-[#0a2342] px-6 py-3 sm:px-10 sm:py-5 rounded-xl sm:rounded-2xl text-base sm:text-lg font-bold shadow-2xl hover:bg-[#e6b325] transition-all duration-300 transform hover:scale-105 hover:shadow-[#ffc72c]/25">
-            <span className="flex items-center gap-2 sm:gap-3">
-              Get Franchise Package
-              <TrophyIcon className="h-5 w-5 sm:h-6 sm:w-6 group-hover:rotate-12 transition-transform" />
-            </span>
-          </button>
-          <button className="text-base sm:text-lg font-semibold text-white hover:text-[#ffc72c] transition-colors duration-300 flex items-center gap-2 border-2 border-white/20 px-6 py-3 sm:px-8 sm:py-5 rounded-xl sm:rounded-2xl hover:border-[#ffc72c]/50">
+          <Link href="/franchiseapply">
+            <button className="group bg-[#ffc72c] text-[#0a2342] px-6 py-3 sm:px-10 sm:py-5 rounded-xl sm:rounded-2xl text-base sm:text-lg font-bold shadow-2xl hover:bg-[#e6b325] transition-all duration-300 transform hover:scale-105 hover:shadow-[#ffc72c]/25">
+              <span className="flex items-center gap-2 sm:gap-3">
+                Get Franchise Package
+                <TrophyIcon className="h-5 w-5 sm:h-6 sm:w-6 group-hover:rotate-12 transition-transform" />
+              </span>
+            </button>
+          </Link>
+          <button
+            className="text-base sm:text-lg font-semibold text-white hover:text-[#ffc72c] transition-colors duration-300 flex items-center gap-2 border-2 border-white/20 px-6 py-3 sm:px-8 sm:py-5 rounded-xl sm:rounded-2xl hover:border-[#ffc72c]/50"
+            onClick={() => setShowRequestCallModal(true)}
+          >
             Schedule a Call
             <ArrowRightIcon className="h-5 w-5 transition-transform group-hover:translate-x-2" />
           </button>
         </div>
+
+        <CallbackFormModal isOpen={showRequestCallModal} onClose={() => setShowRequestCallModal(false)} />
 
         <div className="mt-8 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-8 text-center">
           <div className="text-white/80">

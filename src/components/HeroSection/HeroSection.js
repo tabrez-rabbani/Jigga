@@ -39,26 +39,6 @@ export default function HeroSection() {
         </div>
 
         {/* Stats at bottom - reduced padding */}
-        <div className="px-4 pb-4">
-          <div className="p-3 rounded-2xl bg-[rgba(20,40,36,0.92)] backdrop-blur-2xl shadow-2xl border border-white/10 flex flex-col gap-1.5">
-            <div className="text-sm font-bold text-white mb-1 text-center">JIGGA Franchise Stats</div>
-            <div className="flex items-center justify-between text-white/80 text-xs mb-1">
-              <span>Customer Satisfaction</span>
-              <span className="font-bold text-[var(--color-primary)]">95%</span>
-            </div>
-            <div className="flex items-center justify-between text-white/80 text-xs mb-1">
-              <span>Franchise Success Rate</span>
-              <span className="font-bold text-[var(--color-accent)]">89%</span>
-            </div>
-            <div className="w-full h-1.5 rounded-full bg-white/10 overflow-hidden mb-1">
-              <div className="h-full bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)]" style={{ width: '89%' }}></div>
-            </div>
-            <div className="flex items-center justify-between text-white/80 text-xs">
-              <span>Daily Footfall Avg.</span>
-              <span className="font-bold text-[var(--color-secondary)]">200+ People</span>
-            </div>
-          </div>
-        </div>
       </div>
 
       {/* Desktop/Tablet Layout - Original horizontal layout */}
@@ -87,10 +67,10 @@ export default function HeroSection() {
         {/* Social icons - responsive positioning and visibility */}
         <div className="flex flex-col items-center absolute right-8 md:right-12 top-[26%] md:top-[28%] z-50">
           <div className="flex flex-col items-center gap-4 md:gap-5 px-3 py-4 md:py-5 rounded-full bg-[rgba(20,40,36,0.82)] backdrop-blur-2xl shadow-xl border border-white/10">
-            <a href="#" className="w-7 h-7 flex items-center justify-center text-white text-xl hover:text-[var(--color-primary)] transition" aria-label="Instagram">
+            <a href="https://www.instagram.com/jiggadabeli_official?igsh=cGJqZjFidzVxdThn" target="_blank" rel="noopener noreferrer" className="w-7 h-7 flex items-center justify-center text-white text-xl hover:text-[var(--color-primary)] transition" aria-label="Instagram">
               <FaInstagram />
             </a>
-            <a href="#" className="w-7 h-7 flex items-center justify-center text-white text-xl hover:text-[var(--color-primary)] transition" aria-label="Facebook">
+            <a href="https://www.facebook.com/profile.php?id=61578205075795" target="_blank" rel="noopener noreferrer" className="w-7 h-7 flex items-center justify-center text-white text-xl hover:text-[var(--color-primary)] transition" aria-label="Facebook">
               <FaFacebookF />
             </a>
             <a href="#" className="w-7 h-7 flex items-center justify-center text-white text-xl hover:text-[var(--color-primary)] transition" aria-label="X">
