@@ -5,7 +5,7 @@ const stats = [
   { id: 1, name: 'Happy Customers', value: '50K+', icon: UsersIcon },
   { id: 2, name: 'Franchise Locations', value: '25+', icon: TrophyIcon },
   { id: 3, name: 'Years of Experience', value: '10+', icon: StarIcon },
-  { id: 4, name: 'Menu Items', value: '100+', icon: SparklesIcon },
+  { id: 4, name: 'Menu Items', value: '300+', icon: SparklesIcon },
 ];
 
 export default function Stats() {
@@ -64,7 +64,7 @@ export default function Stats() {
               </div>
             </div>
             <div className="w-full md:max-w-2xl flex justify-end">
-              <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-[#0a2342]/10 bg-white">
+              <div className="hidden md:block relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-[#0a2342]/10 bg-white">
                 <Image
                   src="/img/about_img3.jpg"
                   alt="Brand Strategy Right"

@@ -158,7 +158,7 @@ export default function ApplyForFranchise() {
           </form>
         </div>
       </section>
-      {/* Why We Rock Section (separate, after main section) */}
+      {/* Why We Rock Section */}
       <section className="w-full max-w-6xl mx-auto px-2 sm:px-6 lg:px-8 mt-10 mb-10">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-x-20 items-start justify-center">
           {/* Left: Heading, paragraph, image */}
@@ -204,6 +204,58 @@ export default function ApplyForFranchise() {
               </div>
               <div className="font-bold text-lg mb-2">Brand Value</div>
               <div className="text-sm text-[#222]">Jigga Dabeli & Pizza Cafe is a brand that resonates with youth and families alike, with a vision to expand across India and beyond. Join our success story!</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* Required To Start Section */}
+      <section className="w-full py-4 bg-white">
+        <div className="max-w-full mx-auto px-2">
+          <div className="w-full flex flex-col md:flex-row gap-3 mb-6">
+            <div className="w-full md:w-1/2">
+              <Image
+                src="/img/required_to_start.png"
+                alt="Required to Start"
+                width={900}
+                height={450}
+                className="w-full h-auto object-contain rounded-lg shadow-lg"
+                priority
+              />
+            </div>
+            <div className="w-full md:w-1/2">
+              <Image
+                src="/img/what_do_you_get.png"
+                alt="What Do You Get"
+                width={900}
+                height={450}
+                className="w-full h-auto object-contain rounded-lg shadow-lg"
+                priority
+              />
+            </div>
+          </div>
+        </div>
+        <div className="max-w-full mx-auto px-2 mb-6">
+          <div className="w-full flex flex-col lg:flex-row gap-3">
+            <div className="w-full lg:w-1/2">
+              <Image
+                src="/img/support.png"
+                alt="Support"
+                width={1200}
+                height={400}
+                className="w-full h-auto max-h-190 object-cover"
+                priority
+              />
+            </div>
+            <div className="w-full lg:w-1/2">
+              <h2 className="text-3xl font-bold text-center mb-6 text-gray-800">Timeline</h2>
+              <Image
+                src="/img/timeline.png"
+                alt="Timeline"
+                width={1200}
+                height={600}
+                className="w-full h-auto object-contain rounded-lg shadow-lg"
+                priority
+              />
             </div>
           </div>
         </div>

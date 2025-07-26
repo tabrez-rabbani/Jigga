@@ -206,11 +206,11 @@ export default function AboutPage() {
         <section className="pt-4 pb-8 bg-gradient-to-b from-white to-[#f8f8f8]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#0a2342] mb-10 text-center">
-                Brand <span className="relative inline-block">
-                  Strategy
-                  <span className="absolute left-0 -bottom-1 w-full h-2 bg-gradient-to-r from-[#ffc72c]/30 to-[#1d3557]/10 rounded-full -z-10"></span>
-                </span>
-              </h2>
+              Brand <span className="relative inline-block">
+                Strategy
+                <span className="absolute left-0 -bottom-1 w-full h-2 bg-gradient-to-r from-[#ffc72c]/30 to-[#1d3557]/10 rounded-full -z-10"></span>
+              </span>
+            </h2>
             <div className="flex flex-col md:flex-row items-center justify-between gap-8 mb-10">
               <div className="w-full md:w-1/2 flex justify-start">
                 <div className="relative w-full max-w-2xl aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-[#0a2342]/10 bg-white">

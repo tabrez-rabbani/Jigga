@@ -65,10 +65,13 @@ export default function Navbar() {
             <span className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-secondary)] shadow-lg overflow-hidden">
               <Image src="/img/logo.jpg" alt="Logo" width={44} height={44} className="object-cover rounded-full" priority />
             </span>
-            <span className={`text-xl font-semibold tracking-wide transition-all duration-300 ${scrolled
+            <div className={`flex flex-col leading-tight transition-all duration-300 ${scrolled
               ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
               : 'text-white'
-              }`}>JIGGA</span>
+              }`}>
+              <span className="text-xl font-semibold tracking-wide">JIGGA</span>
+              <span className="text-xs font-medium -mt-0.5">Dabeli & Pizza Cafe</span>
+            </div>
           </Link>
         </div>
         {/* Nav Links - inside border, centered, glassy pills */}
@@ -95,10 +98,13 @@ export default function Navbar() {
           <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-secondary)] shadow-lg overflow-hidden">
             <Image src="/img/logo.jpg" alt="Logo" width={36} height={36} className="object-cover rounded-full" priority />
           </span>
-          <span className={`text-lg font-semibold tracking-wide transition-all duration-300 ${scrolled
+          <div className={`flex flex-col leading-tight transition-all duration-300 ${scrolled
             ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
             : 'text-white'
-            }`}>JIGGA</span>
+            }`}>
+            <span className="text-lg font-semibold tracking-wide">JIGGA</span>
+            <span className="text-[10px] font-medium -mt-0.5">Dabeli & Pizza Cafe</span>
+          </div>
         </Link>
 
         {/* Hamburger Menu Button */}
