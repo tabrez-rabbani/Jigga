@@ -2,6 +2,7 @@ import HeroSection from '../components/HeroSection/HeroSection';
 import SignatureBanner from '../components/SignatureBanner';
 import Stats from '../components/Stats/Stats';
 import FranchiseCTA from '../components/FranchiseCTA/FranchiseCTA';
+import RequiredToStart from '@/components/RequiredToStart';
 // import AboutPreview from '../components/AboutPreview/AboutPreview';
 // import MenuPreview from '../components/MenuPreview/MenuPreview';
 // import GalleryPreview from '../components/GalleryPreview/GalleryPreview';
@@ -15,6 +16,7 @@ export default function Home() {
       <HeroSection />
       <SignatureBanner />
       <Stats />
+      <RequiredToStart/>
       <FranchiseCTA />
       {/* <AboutPreview />
       <Stats />

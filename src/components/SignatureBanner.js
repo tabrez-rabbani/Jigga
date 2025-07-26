@@ -23,7 +23,7 @@ export default function SignatureBanner() {
             height={700}
             className="w-full h-auto rounded-xl shadow object-contain bg-white"
           />
-          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{textShadow:'0 2px 8px #0008'}}>
+          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{ textShadow: '0 2px 8px #0008' }}>
             Jigga dabeli
           </span>
         </div>
@@ -36,7 +36,7 @@ export default function SignatureBanner() {
             height={700}
             className="w-full h-auto rounded-xl shadow object-cover"
           />
-          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{textShadow:'0 2px 8px #0008'}}>
+          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{ textShadow: '0 2px 8px #0008' }}>
             Mango mastani
           </span>
         </div>
@@ -45,8 +45,8 @@ export default function SignatureBanner() {
       <div className="max-w-6xl w-full mx-auto mt-10 mb-8 px-8 py-5 rounded-2xl shadow-2xl bg-gradient-to-b from-white/90 to-[#f8f8f8]/90 border border-[#e6e6e6] backdrop-blur flex flex-col items-center">
         <div className="text-xl sm:text-2xl font-semibold text-[#0a2342] text-center space-y-1">
           <div>Jigga Dabeli – A spicy-sweet explosion wrapped in buttery pav!</div>
-          <div>One bite of Jigga Dabeli, and you’re hooked for life!</div>
-          <div>Street-style soul, signature Jigga flavor – this isn’t just Dabeli, it’s an emotion!”</div>
+          <div>One bite of Jigga Dabeli, and you're hooked for life!</div>
+          <div>Street-style soul, signature Jigga flavor – this isn't just Dabeli, it's an emotion!"</div>
         </div>
       </div>
       {/* Menu Banner Images at the bottom */}
@@ -58,13 +58,55 @@ export default function SignatureBanner() {
           height={500}
           className="w-full max-w-none rounded-xl shadow mb-6"
         />
-        <Image
-          src="/img/menu/menuimg2.png"
-          alt="Menu Banner 2"
-          width={1600}
-          height={400}
-          className="w-full max-w-5xl mx-auto rounded-xl shadow mb-10"
-        />
+        <div className="w-full flex flex-col md:flex-row gap-4 py-2 px-4">
+          <div className="w-full md:w-1/2">
+            <Image
+              src="/img/menu/menuimg3.png"
+              alt="Menu Banner 3"
+              width={800}
+              height={400}
+              className="w-full h-auto object-contain rounded-xl shadow"
+            />
+          </div>
+          <div className="w-full md:w-1/2">
+            <Image
+              src="/img/menu/menuimg2.png"
+              alt="Menu Banner 2"
+              width={800}
+              height={400}
+              className="w-full h-auto object-contain rounded-xl shadow"
+            />
+          </div>
+        </div>
+        <div className="w-full flex flex-col md:flex-row gap-4 py-2 px-4">
+          <div className="w-full md:w-1/2">
+            <Image
+              src="/img/menu/menuimg4.png"
+              alt="Menu Banner 4"
+              width={800}
+              height={400}
+              className="w-full h-auto object-contain rounded-xl shadow"
+            />
+          </div>
+          <div className="w-full md:w-1/2">
+            <Image
+              src="/img/menu/menuimg5.png"
+              alt="Menu Banner 5"
+              width={800}
+              height={400}
+              className="w-full h-auto object-contain rounded-xl shadow"
+            />
+          </div>
+        </div>
+        {/* View Menu Button */}
+        <div className="w-full flex justify-center mt-8 mb-6">
+          <a
+            href="/menu"
+            className="bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-600 hover:to-red-700 text-white font-bold py-4 px-8 rounded-full text-lg shadow-lg transform transition-all duration-300 hover:scale-105 hover:shadow-xl"
+          >
+            View Menu
+          </a>
+        </div>
       </div>
     </div>
   );

@@ -477,7 +477,7 @@ export default function MenuPage() {
             height={700}
             className="w-full h-auto rounded-xl shadow object-contain bg-white"
           />
-          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{textShadow:'0 2px 8px #0008'}}>
+          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{ textShadow: '0 2px 8px #0008' }}>
             Jigga dabeli
           </span>
         </div>
@@ -490,7 +490,7 @@ export default function MenuPage() {
             height={700}
             className="w-full h-auto rounded-xl shadow object-cover"
           />
-          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{textShadow:'0 2px 8px #0008'}}>
+          <span className="block font-extrabold text-2xl sm:text-3xl md:text-4xl text-black drop-shadow-lg underline decoration-4 decoration-white underline-offset-4 text-center mt-2" style={{ textShadow: '0 2px 8px #0008' }}>
             Mango mastani
           </span>
         </div>

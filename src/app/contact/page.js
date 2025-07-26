@@ -39,10 +39,10 @@ export default function ContactPage() {
       <div className="relative py-12 sm:py-16 md:py-20">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,199,44,0.05),transparent_50%)]" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(10,35,66,0.03),transparent_50%)]" />
-        
+
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <motion.h1 
+            <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
@@ -50,7 +50,7 @@ export default function ContactPage() {
             >
               Let&#39;s Talk
             </motion.h1>
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -58,7 +58,7 @@ export default function ContactPage() {
             >
               We&#39;re Here
             </motion.p>
-            <motion.p 
+            <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
@@ -73,9 +73,9 @@ export default function ContactPage() {
       {/* Main Content */}
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
-          
+
           {/* Left Side - Location & Map */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
@@ -85,7 +85,7 @@ export default function ContactPage() {
             <div className="bg-white rounded-2xl shadow-xl p-4 sm:p-8 border border-[#e6e6e6]">
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0a2342] mb-3">Our Location</h2>
               <p className="text-[#0a2342]/70 mb-4 sm:mb-6">We May Be Just A Click Away - Find nearest Outlet</p>
-              
+
               <button className="w-full bg-[#ffc72c] hover:bg-[#e6b325] text-[#0a2342] font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg mb-4 sm:mb-6">
                 Find Nearest Outlet
               </button>
@@ -108,7 +108,7 @@ export default function ContactPage() {
             {/* Get In Touch */}
             <div className="bg-white rounded-2xl shadow-xl p-8 border border-[#e6e6e6]">
               <h2 className="text-2xl sm:text-3xl font-bold text-[#0a2342] mb-6">Get In Touch</h2>
-              
+
               <div className="space-y-4">
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 rounded-full bg-[#ffc72c]/20 flex items-center justify-center">
@@ -154,7 +154,7 @@ export default function ContactPage() {
           </motion.div>
 
           {/* Right Side - Contact Form */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
