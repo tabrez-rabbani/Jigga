@@ -45,8 +45,8 @@ export default function SignatureBanner() {
       <div className="max-w-6xl w-full mx-auto mt-10 mb-8 px-8 py-5 rounded-2xl shadow-2xl bg-gradient-to-b from-white/90 to-[#f8f8f8]/90 border border-[#e6e6e6] backdrop-blur flex flex-col items-center">
         <div className="text-xl sm:text-2xl font-semibold text-[#0a2342] text-center space-y-1">
           <div>Jigga Dabeli – A spicy-sweet explosion wrapped in buttery pav!</div>
-          <div>One bite of Jigga Dabeli, and you're hooked for life!</div>
-          <div>Street-style soul, signature Jigga flavor – this isn't just Dabeli, it's an emotion!"</div>
+          <div>One bite of Jigga Dabeli, and you&apos;re hooked for life!</div>
+          <div>Street-style soul, signature Jigga flavor – this isn&apos;t just Dabeli, it&apos;s an emotion!&quot;</div>
         </div>
       </div>
       {/* Menu Banner Images at the bottom */}
