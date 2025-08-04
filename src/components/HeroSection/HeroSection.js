@@ -12,7 +12,7 @@ export default function HeroSection() {
     <section className="relative w-full h-screen flex flex-col overflow-hidden">
       {/* Background Image with Next.js Image component */}
       <div className="absolute inset-0 z-0 bg-[#ffc72c]">
-        <Image 
+        <Image
           src="/img/hero_section.png"
           alt="Hero background"
           fill
@@ -25,7 +25,7 @@ export default function HeroSection() {
         />
       </div>
       {/* Large Translucent Heading in Background */}
-      <h1 className="absolute left-1/2 top-[12%] sm:top-[10%] md:top-[15%] lg:top-[18%] -translate-x-1/2 text-center whitespace-nowrap text-[8vw] sm:text-[7vw] md:text-[4vw] font-bold text-black select-none z-10 tracking-tight leading-none pointer-events-none">Dabeli & Pizza Cafe</h1>
+      <h1 className="absolute left-1/2 top-[12%] sm:top-[10%] md:top-[15%] lg:top-[18%] -translate-x-1/2 text-center whitespace-nowrap text-[8vw] sm:text-[7vw] md:text-[4vw] font-bold text-black select-none z-10 tracking-tight leading-none pointer-events-none">Jigga Dabeli & Pizza Cafe</h1>
 
       {/* Mobile Layout - Stacked vertically */}
       <div className="sm:hidden flex flex-col h-full relative z-30">

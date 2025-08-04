@@ -166,6 +166,76 @@ export default function GalleryPage() {
 
                 {/* Gallery Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3">
+                    {/* First row with new images */}
+                    <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
+                        <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
+                            <Image
+                                src="/img/gallery/img10.jpg"
+                                alt="Gallery image 10"
+                                fill
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                quality={80}
+                                loading="lazy"
+                                className="absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-4">
+                            <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
+                        </div>
+                    </div>
+                    
+                    <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
+                        <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
+                            <Image
+                                src="/img/gallery/img11.jpg"
+                                alt="Gallery image 11"
+                                fill
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                quality={80}
+                                loading="lazy"
+                                className="absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-4">
+                            <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
+                        </div>
+                    </div>
+                    
+                    <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
+                        <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
+                            <Image
+                                src="/img/gallery/img12.jpg"
+                                alt="Gallery image 12"
+                                fill
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                quality={80}
+                                loading="lazy"
+                                className="absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-4">
+                            <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
+                        </div>
+                    </div>
+                    
+                    <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
+                        <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
+                            <Image
+                                src="/img/gallery/img13.jpg"
+                                alt="Gallery image 13"
+                                fill
+                                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                quality={80}
+                                loading="lazy"
+                                className="absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500"
+                            />
+                        </div>
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-start p-4">
+                            <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
+                        </div>
+                    </div>
+                    
+                    {/* Rest of the gallery */}
                     {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((num) => (
                         <div
                             key={num}
