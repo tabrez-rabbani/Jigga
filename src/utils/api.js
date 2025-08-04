@@ -1,5 +1,5 @@
-// Base API URL
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
+// Base API URL - Updated to point to Next.js backend
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001';
 
 /**
  * Send a contact form submission
@@ -8,7 +8,7 @@ const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
  */
 export const submitContactForm = async (formData) => {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/contact/submit`, {
+    const response = await fetch(`${API_BASE_URL}/api/contact`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -30,7 +30,7 @@ export const submitContactForm = async (formData) => {
  */
 export const submitCallbackRequest = async (formData) => {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/callback/request`, {
+    const response = await fetch(`${API_BASE_URL}/api/callback`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
@@ -52,7 +52,7 @@ export const submitCallbackRequest = async (formData) => {
  */
 export const submitFranchiseApplication = async (formData) => {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/franchise/apply`, {
+    const response = await fetch(`${API_BASE_URL}/api/franchise`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

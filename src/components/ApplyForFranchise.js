@@ -61,7 +61,7 @@ export default function ApplyForFranchise() {
         <div className="md:w-1/2 flex items-center justify-center mb-8 md:mb-0 md:mr-8">
           <div className="w-full max-w-xl rounded-2xl overflow-hidden shadow-2xl border border-[#e6e6e6] bg-white flex items-center justify-center mt-24">
             <Image
-              src="/img/Jigga-Franchise-in-India.jpg"
+              src="/img/jigga cafe.png"
               alt="Jigga Franchise in India"
               width={1000}
               height={700}
@@ -180,11 +180,11 @@ export default function ApplyForFranchise() {
               So, Take the first step and become a part of the ever-growing Jigga Dabeli & Pizza Cafe family! Our vision is to deliver a unique blend of authentic Indian street food and gourmet pizzas to every corner of India. With <span className="font-bold">50K+ Happy Customers, 25+ Franchise Outlets, 10+ Years of Experience</span>, and a menu loved by all ages, we have achieved incredible milestones. Join us and experience the taste, trust, and tradition that sets us apart!
             </p>
             <div className="w-full rounded-2xl overflow-hidden shadow-xl border border-[#e6e6e6] bg-white mb-4 sm:mb-0">
-              <Image 
-                src="/img/about_img2.png" 
-                alt="Jigga Team" 
-                width={800} 
-                height={340} 
+              <Image
+                src="/img/about_img2.png"
+                alt="Jigga Team"
+                width={800}
+                height={340}
                 className="object-cover w-full h-full min-h-[180px] max-h-[260px] sm:min-h-[220px] sm:max-h-[340px]"
                 loading="lazy"
                 quality={75}
@@ -282,4 +282,4 @@ export default function ApplyForFranchise() {
       </section>
     </>
   );
-} 
+}

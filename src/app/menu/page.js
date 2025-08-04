@@ -3,23 +3,52 @@ import Image from 'next/image';
 export default function MenuPage() {
   return (
     <div className="min-h-screen w-full bg-white mt-12 sm:mt-16 py-6 px-1 sm:px-2 lg:px-4">
-      {/* Menu Banner Images */}
-      <div className="mt-12 sm:mt-16 lg:mt-20">
-        <Image
-          src="/img/menu/menuimg.png"
-          alt="Menu Banner"
-          width={1920}
-          height={500}
-          className="w-full max-w-none rounded-xl shadow mb-6"
-          priority
-        />
-        <Image
-          src="/img/menu/menuimg2.png"
-          alt="Menu Banner 2"
-          width={1600}
-          height={400}
-          className="w-full max-w-5xl mx-auto rounded-xl shadow mb-10"
-        />
+      {/* Custom Menu Banner */}
+      <div className="mt-12 sm:mt-16 lg:mt-20 mb-10">
+        <div className="bg-white rounded-2xl shadow-2xl p-6 sm:p-8 relative overflow-hidden border border-gray-200">
+          {/* Main Content */}
+          <div className="relative z-10">
+            {/* Top Section */}
+            <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 mb-6">
+              <div className="bg-gray-100 rounded-xl px-4 py-3 shadow-lg border-2 border-black text-center sm:text-left">
+                <h2 className="text-xl sm:text-2xl font-bold text-black">Our Menu</h2>
+              </div>
+              <div className="bg-gray-100 rounded-xl px-4 py-3 shadow-lg border-l-4 border-r-4 border-green-700 text-center sm:text-left">
+                <h2 className="text-xl sm:text-2xl font-bold text-black">Wide variety under one roof</h2>
+              </div>
+            </div>
+
+            {/* Bottom Section - Food Categories */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="bg-gray-100 rounded-xl p-4 shadow-lg border-2 border-dashed border-black relative">
+                <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 flex gap-1">
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                </div>
+                <h3 className="text-lg font-bold text-black text-center mt-2">Indian Street Food</h3>
+              </div>
+
+              <div className="bg-gray-100 rounded-xl p-4 shadow-lg border-2 border-dashed border-black relative">
+                <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 flex gap-1">
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                </div>
+                <h3 className="text-lg font-bold text-black text-center mt-2">Pizza & burger<br />Fastfood flavours</h3>
+              </div>
+
+              <div className="bg-gray-100 rounded-xl p-4 shadow-lg border-2 border-dashed border-black relative">
+                <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 flex gap-1">
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                  <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
+                </div>
+                <h3 className="text-lg font-bold text-black text-center mt-2">UDUPI Food</h3>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
       <div className="w-full max-w-none mx-auto relative mt-8 sm:mt-12">
         {/* Overlapping Top Images */}
@@ -458,14 +487,12 @@ export default function MenuPage() {
           </div>
         </div>
       </div>
-      {/* Signature Banner at Bottom */}
-      <Image
-        src="/img/menu/signature.png"
-        alt="Signature Food Item"
-        width={1920}
-        height={400}
-        className="w-full max-w-none block mx-auto mt-12 rounded-xl shadow"
-      />
+      {/* Simple Heading */}
+      <div className="w-full max-w-none mx-auto mt-12 mb-8">
+        <div className="bg-white rounded-2xl shadow-lg p-8 sm:p-12 border border-gray-200">
+          <h2 className="text-3xl sm:text-4xl font-bold text-black text-center">Signature Food Item</h2>
+        </div>
+      </div>
       {/* Two images below signature banner */}
       <div className="max-w-6xl mx-auto mt-8 flex flex-col md:flex-row gap-6 md:gap-8 px-2">
         {/* Left image + name */}

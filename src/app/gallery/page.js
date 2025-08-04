@@ -183,7 +183,7 @@ export default function GalleryPage() {
                             <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
                         </div>
                     </div>
-                    
+
                     <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
                         <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
                             <Image
@@ -200,7 +200,7 @@ export default function GalleryPage() {
                             <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
                         </div>
                     </div>
-                    
+
                     <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
                         <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
                             <Image
@@ -217,7 +217,7 @@ export default function GalleryPage() {
                             <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
                         </div>
                     </div>
-                    
+
                     <div className="relative overflow-hidden rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group bg-transparent p-0">
                         <div className="w-full" style={{ paddingBottom: '100%', position: 'relative' }}>
                             <Image
@@ -234,7 +234,7 @@ export default function GalleryPage() {
                             <span className="text-white font-medium text-sm">Jigga Cafe Experience</span>
                         </div>
                     </div>
-                    
+
                     {/* Rest of the gallery */}
                     {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((num) => (
                         <div
