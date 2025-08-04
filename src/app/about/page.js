@@ -1,3 +1,4 @@
+"use client";
 import Image from 'next/image';
 import {
   StarIcon,
@@ -159,7 +160,17 @@ export default function AboutPage() {
                         <SparklesIcon className="h-5 w-5 group-hover:rotate-12 transition-transform" />
                       </span>
                     </button>
-                    <button className="border-2 border-[#ffc72c] text-[#0a2342] px-6 py-3 sm:px-8 sm:py-4 rounded-xl font-semibold hover:bg-[#ffc72c] hover:text-white transition-all duration-300">
+                    <button
+                      onClick={() => {
+                        const link = document.createElement('a');
+                        link.href = '/img/Jigga_dabeli_&_pizza_cafe_profile.pdf';
+                        link.download = 'Jigga_Dabeli_Pizza_Cafe_Brochure.pdf';
+                        document.body.appendChild(link);
+                        link.click();
+                        document.body.removeChild(link);
+                      }}
+                      className="border-2 border-[#ffc72c] text-[#0a2342] px-6 py-3 sm:px-8 sm:py-4 rounded-xl font-semibold hover:bg-[#ffc72c] hover:text-white transition-all duration-300"
+                    >
                       Download Brochure
                     </button>
                   </div>

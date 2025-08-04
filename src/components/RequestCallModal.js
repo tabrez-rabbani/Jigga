@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Phone } from 'lucide-react';
+import { submitCallbackRequest } from '../utils/api';
 
 export default function CallbackFormModal({ isOpen, onClose }) {
   const [formData, setFormData] = useState({
@@ -54,28 +55,28 @@ export default function CallbackFormModal({ isOpen, onClose }) {
     setIsSubmitting(true);
 
     try {
-      // In a real implementation, this would send data to an API
-      console.log('Callback request submitted:', formData);
+      const data = await submitCallbackRequest(formData);
 
-      // Simulate API call
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      if (data.success) {
+        // Reset form after successful submission
+        setFormData({
+          fullName: '',
+          mobile: '',
+          city: '',
+          email: '',
+          bestTime: ''
+        });
 
-      // Reset form after successful submission
-      setFormData({
-        fullName: '',
-        mobile: '',
-        city: '',
-        email: '',
-        bestTime: ''
-      });
-
-      // Show success message and close modal
-      alert('Callback request submitted successfully! We will contact you soon.');
-      onClose();
+        // Show success message and close modal
+        alert(data.message || 'Callback request submitted successfully! We will contact you within 24 hours.');
+        onClose();
+      } else {
+        setErrors({ form: data.message || 'Failed to submit request. Please try again.' });
+      }
 
     } catch (error) {
       console.error('Error submitting callback request:', error);
-      setErrors({ form: 'Failed to submit request. Please try again.' });
+      setErrors({ form: error.message || 'Network error. Please check your connection and try again.' });
     } finally {
       setIsSubmitting(false);
     }

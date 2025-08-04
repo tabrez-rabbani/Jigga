@@ -484,7 +484,7 @@ export default function MenuPage() {
         {/* Right image + name */}
         <div className="flex flex-col items-center w-full md:w-1/3">
           <Image
-            src="/img/img92.jpg"
+            src="/img/img93.jpg"
             alt="Mango Mastani"
             width={600}
             height={700}

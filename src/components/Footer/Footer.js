@@ -142,14 +142,20 @@ export default function Footer() {
                             <ul className="space-y-3">
                                 {franchiseLinks.map((link, index) => (
                                     <li key={index}>
-                                        <Link
-                                            href={link.href}
-                                            className={`text-[#0a2342]/70 hover:text-[#ffc72c] transition-colors duration-300 text-sm font-medium flex items-center gap-2 group ${link.name === 'Apply Now' ? 'text-[#ffc72c] font-semibold' : ''
-                                                }`}
-                                        >
-                                            <div className="w-1.5 h-1.5 bg-[#ffc72c]/40 rounded-full group-hover:bg-[#ffc72c] transition-colors"></div>
-                                            {link.name}
-                                        </Link>
+                                        {link.name === 'Apply Now' || link.name === 'Franchise Opportunities' ? (
+                                            <Link
+                                                href={link.href}
+                                                className={`text-sm font-medium flex items-center gap-2 group transition-colors duration-300 ${link.name === 'Apply Now' ? 'text-[#ffc72c] font-semibold' : 'text-[#0a2342]/70 hover:text-[#ffc72c]'}`}
+                                            >
+                                                <div className={`w-1.5 h-1.5 rounded-full ${link.name === 'Apply Now' ? 'bg-[#ffc72c]' : 'bg-[#ffc72c]/40 group-hover:bg-[#ffc72c]'}`}></div>
+                                                {link.name}
+                                            </Link>
+                                        ) : (
+                                            <span className="text-[#0a2342]/50 text-sm font-medium flex items-center gap-2">
+                                                <div className="w-1.5 h-1.5 bg-[#0a2342]/20 rounded-full"></div>
+                                                {link.name}
+                                            </span>
+                                        )}
                                     </li>
                                 ))}
                             </ul>
@@ -228,12 +234,11 @@ export default function Footer() {
                             <div className="flex flex-wrap items-center justify-center gap-1">
                                 {legalLinks.map((link, index) => (
                                     <div key={index} className="flex items-center">
-                                        <Link
-                                            href={link.href}
-                                            className="text-xs text-[#0a2342]/50 hover:text-[#ffc72c] transition-colors duration-300 px-3 py-1 rounded-lg hover:bg-[#ffc72c]/5"
+                                        <span
+                                            className="text-xs text-[#0a2342]/50 px-3 py-1 rounded-lg"
                                         >
                                             {link.name}
-                                        </Link>
+                                        </span>
                                         {index < legalLinks.length - 1 && (
                                             <div className="w-px h-3 bg-[#0a2342]/20"></div>
                                         )}

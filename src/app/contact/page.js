@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaClock } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+import { submitContactForm } from '../../utils/api';
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
@@ -22,15 +23,25 @@ export default function ContactPage() {
     }));
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setIsSubmitting(true);
-    // Simulate form submission
-    setTimeout(() => {
-      alert('Message sent successfully! We will get back to you soon.');
-      setFormData({ name: '', contactNumber: '', email: '', message: '' });
+
+    try {
+      const response = await submitContactForm(formData);
+
+      if (response.success) {
+        alert(response.message || 'Message sent successfully! We will get back to you soon.');
+        setFormData({ name: '', contactNumber: '', email: '', message: '' });
+      } else {
+        alert(response.message || 'Failed to send message. Please try again.');
+      }
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('An error occurred. Please try again later.');
+    } finally {
       setIsSubmitting(false);
-    }, 1000);
+    }
   };
 
   return (
@@ -93,7 +104,7 @@ export default function ContactPage() {
               {/* Google Maps Embed */}
               <div className="w-full h-64 sm:h-80 rounded-xl overflow-hidden shadow-lg border border-[#e6e6e6]">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3775.8850852181004!2d76.529048!3d18.847776700000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcff7003b032187%3A0xd2b15a7f18dee487!2sJigga%20dabeli%26pizza%20Cafe!5e0!3m2!1sen!2sin!4v1753467693678!5m2!1sen!2sin"
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3782.3374599693334!2d73.94375227519257!3d18.558818782542165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTjCsDMzJzMxLjgiTiA3M8KwNTYnNDYuOCJF!5e0!3m2!1sen!2sin!4v1754302508128!5m2!1sen!2sin"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

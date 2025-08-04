@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import { useState } from 'react';
+import { submitFranchiseApplication } from '../utils/api';
 
 export default function ApplyForFranchise() {
   const [form, setForm] = useState({
@@ -31,15 +32,26 @@ export default function ApplyForFranchise() {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validate()) return;
     setIsSubmitting(true);
-    setTimeout(() => {
+
+    try {
+      const data = await submitFranchiseApplication(form);
+
+      if (data.success) {
+        alert('Application submitted successfully! We will contact you soon.');
+        setForm({ fullName: '', mobile: '', city: '', email: '', area: '', message: '', budget: '' });
+      } else {
+        alert(data.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      console.error('Submission error:', error);
+      alert(error.message || 'Network error. Please check your connection and try again.');
+    } finally {
       setIsSubmitting(false);
-      alert('Application submitted!');
-      setForm({ fullName: '', mobile: '', city: '', email: '', area: '', message: '', budget: '' });
-    }, 1000);
+    }
   };
 
   return (
@@ -168,7 +180,15 @@ export default function ApplyForFranchise() {
               So, Take the first step and become a part of the ever-growing Jigga Dabeli & Pizza Cafe family! Our vision is to deliver a unique blend of authentic Indian street food and gourmet pizzas to every corner of India. With <span className="font-bold">50K+ Happy Customers, 25+ Franchise Outlets, 10+ Years of Experience</span>, and a menu loved by all ages, we have achieved incredible milestones. Join us and experience the taste, trust, and tradition that sets us apart!
             </p>
             <div className="w-full rounded-2xl overflow-hidden shadow-xl border border-[#e6e6e6] bg-white mb-4 sm:mb-0">
-              <Image src="/img/about_img2.png" alt="Jigga Team" width={800} height={340} className="object-cover w-full h-full min-h-[180px] max-h-[260px] sm:min-h-[220px] sm:max-h-[340px]" />
+              <Image 
+                src="/img/about_img2.png" 
+                alt="Jigga Team" 
+                width={800} 
+                height={340} 
+                className="object-cover w-full h-full min-h-[180px] max-h-[260px] sm:min-h-[220px] sm:max-h-[340px]"
+                loading="lazy"
+                quality={75}
+              />
             </div>
           </div>
           {/* Right: 2x2 grid of cards */}

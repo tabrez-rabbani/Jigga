@@ -32,19 +32,7 @@ export default function Navbar() {
   const pathname = usePathname();
 
   useEffect(() => {
-    if (pathname !== '/') {
-      setScrolled(true);
-      return;
-    }
-    const handleScroll = () => {
-      if (window.scrollY > 80) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    // Removed scroll logic - keeping scrolled state for consistency
   }, [pathname]);
 
   const toggleMenu = () => {
@@ -65,10 +53,7 @@ export default function Navbar() {
             <span className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-secondary)] shadow-lg overflow-hidden">
               <Image src="/img/logo.jpg" alt="Logo" width={44} height={44} className="object-cover rounded-full" priority />
             </span>
-            <div className={`flex flex-col leading-tight transition-all duration-300 ${scrolled
-              ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
-              : 'text-white'
-              }`}>
+            <div className="flex flex-col leading-tight text-black">
               <span className="text-xl font-semibold tracking-wide">JIGGA</span>
               <span className="text-xs font-medium -mt-0.5">Dabeli & Pizza Cafe</span>
             </div>
@@ -80,7 +65,7 @@ export default function Navbar() {
             <Link href="/" className="px-5 py-2 rounded-full bg-white/10 text-white font-semibold shadow-inner border border-white/10 backdrop-blur-[2px] transition-all">Home</Link>
             <Link href="/about" className="px-5 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all">About</Link>
             <Link href="/menu" className="px-5 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all">Menu</Link>
-            <Link href="/pricing" className="px-5 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all">Pricing</Link>
+            <Link href="/franchise" className="px-5 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all">Franchise</Link>
             <Link href="/gallery" className="px-5 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all">Gallery</Link>
             <Link href="/contact" className="px-5 py-2 rounded-full bg-white/10 text-white font-semibold shadow-inner border border-white/10 backdrop-blur-[2px] transition-all">Contact</Link>
           </div>
@@ -98,10 +83,7 @@ export default function Navbar() {
           <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-gradient-to-br from-[var(--color-primary)] to-[var(--color-secondary)] shadow-lg overflow-hidden">
             <Image src="/img/logo.jpg" alt="Logo" width={36} height={36} className="object-cover rounded-full" priority />
           </span>
-          <div className={`flex flex-col leading-tight transition-all duration-300 ${scrolled
-            ? 'text-[#0a2342] bg-white/80 px-2 rounded drop-shadow-[0_1px_4px_rgba(0,0,0,0.08)]'
-            : 'text-white'
-            }`}>
+          <div className="flex flex-col leading-tight text-black">
             <span className="text-lg font-semibold tracking-wide">JIGGA</span>
             <span className="text-[10px] font-medium -mt-0.5">Dabeli & Pizza Cafe</span>
           </div>
@@ -127,7 +109,7 @@ export default function Navbar() {
                 <Link href="/" onClick={closeMenu} className="px-4 py-2 rounded-full bg-white/10 text-white font-semibold shadow-inner border border-white/10 backdrop-blur-[2px] transition-all text-center">Home</Link>
                 <Link href="/about" onClick={closeMenu} className="px-4 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all text-center text-white/80">About</Link>
                 <Link href="/menu" onClick={closeMenu} className="px-4 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all text-center text-white/80">Menu</Link>
-                <Link href="/pricing" onClick={closeMenu} className="px-4 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all text-center text-white/80">Pricing</Link>
+                <Link href="/franchise" onClick={closeMenu} className="px-4 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all text-center text-white/80">Franchise</Link>
                 <Link href="/gallery" onClick={closeMenu} className="px-4 py-2 rounded-full hover:bg-white/5 hover:text-white transition-all text-center text-white/80">Gallery</Link>
                 <Link href="/contact" onClick={closeMenu} className="px-4 py-2 rounded-full bg-white/10 text-white font-semibold shadow-inner border border-white/10 backdrop-blur-[2px] transition-all text-center">Contact</Link>
               </div>
