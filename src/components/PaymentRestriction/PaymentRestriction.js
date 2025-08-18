@@ -17,8 +17,8 @@ export default function PaymentRestriction() {
                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z" fill="currentColor"/>
               </svg>
             </div>
-            <h1 className="text-2xl font-bold text-white mb-2">🚫 Access Restricted</h1>
-            <p className="text-white/95 text-base font-medium">Payment Required to Continue</p>
+            <h1 className="text-2xl font-bold text-white mb-2">🚫 Website Restricted By Developer</h1>
+            <p className="text-white/95 text-base font-medium">Due To Incomplete Payments Of Development</p>
           </div>
         </div>
 
@@ -34,7 +34,7 @@ export default function PaymentRestriction() {
               </div>
               <div>
                 <p className="text-red-800 font-semibold mb-2 text-base">
-                  Site owner must complete payment by <span className="font-bold">August 16, 2025</span>
+                  Site owner must complete payment by <span className="font-bold">August 20, 2025</span>
                 </p>
                 <p className="text-red-700 text-sm">
                   ⚠️ All website data will be permanently deleted after this date
