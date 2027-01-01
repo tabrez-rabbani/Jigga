@@ -42,12 +42,12 @@ export default function HeroSection() {
           <div className="text-base text-[#0097b2] font-semibold text-center mb-1">Serve authentic Dabeli & Pizza with a desi twist.</div>
           <div className="text-sm text-black text-center mb-1">Be your own boss — low investment, high returns!</div>
           <div className="text-sm text-[#0097b2] font-semibold text-center mb-1">Franchise Now Available Across India</div>
-          <div className="text-sm text-black text-center mb-1">👉 Dine-in | Takeaway | Online Orders</div>
+          <div className="text-sm text-black text-center mb-1">Dine-in | Takeaway | Online Orders</div>
           <div className="text-sm text-[#0097b2] font-semibold text-center mb-3">Join the JIGGA family today!</div>
 
           {/* CTA Buttons */}
           <div className="flex flex-col gap-2">
-            <button type="button" onClick={() => setShowRequestCallModal(true)} className="px-7 py-2.5 rounded-full bg-[#4CAF50] text-white font-bold text-base shadow-xl hover:bg-[#45a049] transition-all border border-[#45a049] backdrop-blur flex items-center justify-center gap-2 whitespace-nowrap">📞 Request a Call</button>
+            <button type="button" onClick={() => setShowRequestCallModal(true)} className="px-7 py-2.5 rounded-full bg-[#4CAF50] text-white font-bold text-base shadow-xl hover:bg-[#45a049] transition-all border border-[#45a049] backdrop-blur flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer">Request a Call</button>
             <Link href="/franchiseapply" className="px-7 py-2.5 rounded-full bg-[rgba(0,0,0,0.15)] text-black font-bold text-base shadow-xl border border-black/20 hover:bg-black/20 transition-all backdrop-blur flex items-center justify-center gap-2 whitespace-nowrap">Apply for Franchise</Link>
           </div>
         </div>
@@ -68,12 +68,12 @@ export default function HeroSection() {
           <div className="text-base md:text-lg lg:text-xl text-[#0097b2] font-semibold mb-1">Serve authentic Dabeli & Pizza with a desi twist.</div>
           <div className="text-sm md:text-lg text-black mb-1">Be your own boss — low investment, high returns!</div>
           <div className="text-sm md:text-lg text-[#0097b2] font-semibold mb-1">Franchise Now Available Across India</div>
-          <div className="text-sm md:text-base text-black mb-2">👉 Dine-in | Takeaway | Online Orders</div>
+          <div className="text-sm md:text-base text-black mb-2">Dine-in | Takeaway | Online Orders</div>
           <div className="text-sm md:text-base text-[#0097b2] font-semibold mb-2">Join the JIGGA family today!</div>
 
           {/* CTA Buttons - responsive layout */}
           <div className="flex flex-row gap-4 mt-2">
-            <button type="button" onClick={() => setShowRequestCallModal(true)} className="px-7 py-2.5 rounded-full bg-[#4CAF50] text-white font-bold text-base shadow-xl hover:bg-[#45a049] transition-all border border-[#45a049] backdrop-blur flex items-center gap-2 whitespace-nowrap">📞 Request a Call</button>
+            <button type="button" onClick={() => setShowRequestCallModal(true)} className="px-7 py-2.5 rounded-full bg-[#4CAF50] text-white font-bold text-base shadow-xl hover:bg-[#45a049] transition-all border border-[#45a049] backdrop-blur flex items-center gap-2 whitespace-nowrap cursor-pointer">Request a Call</button>
             <Link href="/franchiseapply" className="px-7 py-2.5 rounded-full bg-[rgba(0,0,0,0.15)] text-black font-bold text-base shadow-xl border border-black/20 hover:bg-black/20 transition-all backdrop-blur flex items-center gap-2 whitespace-nowrap">Apply for Franchise</Link>
           </div>
         </div>
